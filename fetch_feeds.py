@@ -7,6 +7,10 @@ from email.utils import parsedate_to_datetime
 PER_FEED = 15
 HEAD = {"User-Agent": "Mozilla/5.0 (personal India Intelligence reader)"}
 
+def is_english(text):
+    """False if the text contains Devanagari (Hindi) or other non-Latin letters."""
+    return not any(ord(c) > 0x024F and c.isalpha() for c in text)
+
 def tag(e):
     return e.tag.split("}")[-1]
 
@@ -41,7 +45,7 @@ def parse(xml_bytes):
             link = child_text(e, "link") or atom_link(e)
             date = child_text(e, "pubDate") or child_text(e, "updated") or child_text(e, "published")
             title = child_text(e, "title")
-            if title and link.startswith(("http://", "https://")):
+            if title and is_english(title) and link.startswith(("http://", "https://")):
                 out.append({"title": title, "link": link, "date": to_iso(date)})
     return out
 
