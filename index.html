@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>India Intelligence – Personal edition</title>
+<style>
+:root{--bg:#f5f4f0;--panel:#fff;--ink:#17202b;--mute:#5f6b7a;--line:#dcd9cf;--g:#1f8a4c;--acc:#c9791a;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1116;--panel:#1b1f26;--ink:#eceff3;--mute:#98a2b0;--line:#2c333d;--g:#3ddc84;--acc:#e8a33d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1116;--panel:#1b1f26;--ink:#eceff3;--mute:#98a2b0;--line:#2c333d;--g:#3ddc84;--acc:#e8a33d;color-scheme:dark}
+*{box-sizing:border-box}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+main{max-width:980px;margin:0 auto;padding:18px 14px 60px}
+h1{font-size:clamp(1.6rem,6vw,2.3rem);margin:0;line-height:1.15}
+h2{font-size:1.15rem;margin:0 0 8px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.sub{color:var(--mute);margin:4px 0 0}
+.badge{background:color-mix(in srgb,var(--g) 18%,transparent);color:var(--g);border-radius:99px;padding:4px 12px;font-size:.85rem;white-space:nowrap}
+.kca{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}
+.kca div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kca b{color:var(--g);font-size:1.15rem;display:block}.kca span{color:var(--mute);font-size:.85rem}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:left;display:block;width:100%}
+.tile[aria-pressed="true"]{border-color:var(--g);box-shadow:0 0 0 2px var(--g) inset}
+.tile .ic{font-size:1.5rem}.tile h3{margin:6px 0 2px;font-size:1.02rem}
+.tile p{margin:0;color:var(--mute);font-size:.88rem}.tile .n{float:right;color:var(--mute);font-size:.85rem}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:16px}
+.src{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
+.src a{border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:.88rem;color:var(--ink);text-decoration:none}
+.src a:hover{border-color:var(--g)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.bar input[type=search]{flex:1 1 180px}
+.btn{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:8px 14px}
+.btn.p{background:var(--g);border-color:var(--g);color:#06210f;font-weight:600}
+input,select,textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px}
+label{display:block;font-weight:600;font-size:.92rem;margin-top:12px}
+label small{font-weight:400;color:var(--mute)}
+.multi{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.multi label{display:flex;align-items:center;gap:6px;margin:0;font-weight:400;border:1px solid var(--line);border-radius:99px;padding:4px 10px;font-size:.85rem}
+.multi input{width:auto}
+.brief{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--c,var(--g));border-radius:12px;padding:12px 14px;margin-top:10px}
+.brief summary{cursor:pointer;font-weight:600;list-style:none}
+.brief summary::-webkit-details-marker{display:none}
+.meta{color:var(--mute);font-size:.82rem;font-weight:400;margin-top:2px}
+.conf{display:inline-block;border-radius:99px;padding:1px 9px;font-size:.78rem;font-weight:600;border:1px solid var(--line)}
+.conf.Confirmed{color:var(--g);border-color:var(--g)}.conf.Corroborated{color:#3b8bdb;border-color:#3b8bdb}.conf.Emerging{color:var(--acc);border-color:var(--acc)}.conf.Unverified{color:#d6455d;border-color:#d6455d}
+.f{margin-top:10px}.f b{display:block;font-size:.85rem;color:var(--mute)}.f div{white-space:pre-wrap;overflow-wrap:anywhere}
+.f a{color:var(--g)}
+.empty{color:var(--mute);text-align:center;padding:26px 8px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:7px 0}.chk input{width:18px;height:18px;margin-top:4px}
+.note{color:var(--mute);font-size:.82rem;margin-top:26px}
+@media (max-width:520px){.kca span{display:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="head">
+ <div><h1>India Intelligence</h1><p class="sub">Policy, economy, innovation, opportunities</p></div>
+ <div style="text-align:right"><span class="badge">Personal edition</span><br><button class="btn" id="theme" style="margin-top:8px;padding:4px 10px;font-size:.82rem" aria-label="Switch colour theme">Theme</button></div>
+</div>
+
+<div class="kca" aria-label="Know, connect, act">
+ <div><b>Know</b><span>What is happening?</span></div>
+ <div><b>Connect</b><span>What does it affect?</span></div>
+ <div><b>Act</b><span>What should I do?</span></div>
+</div>
+
+<div class="tiles" id="tiles" role="group" aria-label="Pillars"></div>
+
+<section class="panel" id="pillarInfo" aria-live="polite"></section>
+
+<section class="panel" id="latestWrap"><h2>Latest from official sources</h2><div id="latest"></div></section>
+
+<div class="bar">
+ <input type="search" id="q" placeholder="Search your briefs" aria-label="Search your briefs">
+ <button class="btn p" id="newBtn">New brief</button>
+</div>
+
+<section class="panel" id="formWrap" hidden>
+ <h2 id="formTitle">New brief</h2>
+ <form id="f">
+  <label for="fp">Pillar</label><select id="fp"></select>
+  <label for="ft">Headline</label><input id="ft" required placeholder="Short title of the development">
+  <label for="f1">1. What changed? <small>Actual development and date</small></label><textarea id="f1" rows="2" required></textarea>
+  <label for="f2">2. Original evidence <small>Government document, dataset or research. Paste the link.</small></label><textarea id="f2" rows="2"></textarea>
+  <label for="f3">3. Why it matters <small>The underlying reason</small></label><textarea id="f3" rows="2"></textarea>
+  <label for="f4">4. Who is affected? <small>Citizens, industries and businesses</small></label><textarea id="f4" rows="2"></textarea>
+  <label for="f5">5. What comes next? <small>Likely developments and timelines</small></label><textarea id="f5" rows="2"></textarea>
+  <label for="f6">6. Opportunity / risk <small>Who benefits and who loses</small></label><textarea id="f6" rows="2"></textarea>
+  <label for="f7">7. Confidence</label>
+  <select id="f7"><option>Confirmed</option><option>Corroborated</option><option>Emerging</option><option selected>Unverified</option></select>
+  <label for="f8">8. What to watch <small>The next measurable signal</small></label><textarea id="f8" rows="2"></textarea>
+  <label>Also touches <small>Connects this brief to other pillars</small></label><div class="multi" id="fc"></div>
+  <label for="f9">My action <small>What should I do? (optional)</small></label><textarea id="f9" rows="2"></textarea>
+  <div class="row"><button class="btn p" type="submit">Save brief</button><button class="btn" type="button" id="cancel">Cancel</button></div>
+ </form>
+</section>
+
+<div id="list" aria-live="polite"></div>
+
+<section class="panel">
+ <h2>Weekly routine</h2>
+ <div id="week"></div>
+</section>
+
+<section class="panel">
+ <h2>Backup</h2>
+ <p class="sub" style="margin-top:0">Your briefs are saved only in this browser on this device. Download a backup so you can restore them or move to another device.</p>
+ <div class="row"><button class="btn" id="exp">Download backup</button><label class="btn" style="margin:0;font-weight:400">Restore backup<input type="file" id="imp" accept="application/json" hidden></label></div>
+</section>
+
+<p class="note">A personal tracker. It doesn’t fetch live news, so add briefs from the official sources listed under each pillar. Not investment or legal advice.</p>
+</main>
+
+<script>
+const P=[
+{id:"gov",n:"Government & Policy",ic:"🏛️",c:"#c9791a",d:"New bills, Acts, regulations, taxation and implementation.",s:[["PRS India","https://prsindia.org"],["Sansad","https://sansad.in"],["PIB","https://pib.gov.in"],["e-Gazette","https://egazette.gov.in"],["MyGov","https://www.mygov.in"]]},
+{id:"eco",n:"Economy & Consumption",ic:"📈",c:"#1c8f8f",d:"GDP, spending, demographics, demand and inflation.",s:[["MoSPI","https://mospi.gov.in"],["RBI","https://rbi.org.in"],["Union Budget","https://www.indiabudget.gov.in"],["NITI Aayog","https://niti.gov.in"],["data.gov.in","https://data.gov.in"]]},
+{id:"tech",n:"Technology & Innovation",ic:"🔬",c:"#4c6ef5",d:"AI, patents, biotech, energy and emerging technologies.",s:[["MeitY","https://www.meity.gov.in"],["IndiaAI","https://indiaai.gov.in"],["TRAI","https://trai.gov.in"],["DST","https://dst.gov.in"],["DBT","https://dbtindia.gov.in"]]},
+{id:"ind",n:"Industry & Business",ic:"🏭",c:"#8f6b3a",d:"Pharma, food, chemicals, manufacturing and new markets.",s:[["DPIIT","https://dpiit.gov.in"],["CDSCO","https://cdsco.gov.in"],["FSSAI","https://fssai.gov.in"],["MCA","https://www.mca.gov.in"],["Invest India","https://www.investindia.gov.in"]]},
+{id:"glo",n:"Global Developments",ic:"🌐",c:"#7950c8",d:"Trade, geopolitics, foreign policy and global trends.",s:[["MEA","https://www.mea.gov.in"],["Commerce Ministry","https://commerce.gov.in"],["DGFT","https://www.dgft.gov.in"],["WTO","https://www.wto.org"]]},
+{id:"inv",n:"Investment Intelligence",ic:"💹",c:"#2f9e44",d:"Future demand, companies, supply chains and valuations.",s:[["SEBI","https://www.sebi.gov.in"],["NSE","https://www.nseindia.com"],["BSE","https://www.bseindia.com"],["RBI","https://rbi.org.in"],["IRDAI","https://irdai.gov.in"]]},
+{id:"con",n:"Constitution & Rights",ic:"⚖️",c:"#c2415d",d:"Articles, citizen rights, Parliament and public expenditure.",s:[["India Code","https://www.indiacode.nic.in"],["Legislative Dept","https://legislative.gov.in"],["Supreme Court","https://main.sci.gov.in"],["Sansad","https://sansad.in"],["PRS India","https://prsindia.org"]]},
+{id:"qol",n:"Quality of Life",ic:"❤️",c:"#d6336c",d:"Healthcare, education, food, housing and lifestyle.",s:[["Health Ministry","https://mohfw.gov.in"],["Education Ministry","https://www.education.gov.in"],["FSSAI","https://fssai.gov.in"],["NPPA","https://nppaindia.nic.in"],["Housing & Urban Affairs","https://mohua.gov.in"]]}];
+const WEEK=["Check PRS and PIB for new bills and Cabinet decisions","Read one primary document (draft rule, report or dataset) in full","Check the sources of one pillar you don’t follow yet","Add the most important findings as briefs, with evidence links","Review older briefs: has the “what to watch” signal appeared?"];
+const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const S={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
+let briefs=S.get("ii-briefs",[]),cur="all",editId=null,week=S.get("ii-week",{});
+const save=()=>{if(!S.set("ii-briefs",briefs))alert("Couldn’t save in this browser. Download a backup to keep your briefs.")};
+const link=t=>esc(t).replace(/(https?:\/\/[^\s<]+)/g,'<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>');
+
+$("#theme").onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=d?"light":"dark"};
+
+function tiles(){$("#tiles").innerHTML='<button class="tile" data-id="all" aria-pressed="'+(cur==="all")+'"><span class="ic">🧭</span><span class="n">'+briefs.length+'</span><h3>All pillars</h3><p>Every brief in one view.</p></button>'+
+P.map(p=>'<button class="tile" data-id="'+p.id+'" aria-pressed="'+(cur===p.id)+'"><span class="ic">'+p.ic+'</span><span class="n">'+briefs.filter(b=>b.p===p.id).length+'</span><h3>'+esc(p.n)+'</h3><p>'+esc(p.d)+'</p></button>').join("");
+document.querySelectorAll(".tile").forEach(t=>t.onclick=()=>{cur=t.dataset.id;tiles();info();list();renderLatest()})}
+function info(){const p=P.find(x=>x.id===cur);$("#pillarInfo").innerHTML=p?'<h2>'+p.ic+' '+esc(p.n)+'</h2><div>'+esc(p.d)+'</div><div class="src">'+p.s.map(s=>'<a href="'+s[1]+'" target="_blank" rel="noopener noreferrer">'+esc(s[0])+'</a>').join("")+'</div>':'<h2>Official sources by pillar</h2><div class="sub" style="margin:0">Pick a pillar to see where its primary documents are published. Every brief should point back to one.</div>'}
+function list(){const q=$("#q").value.toLowerCase();
+const items=briefs.filter(b=>(cur==="all"||b.p===cur||(b.also||[]).includes(cur))&&(!q||JSON.stringify(b).toLowerCase().includes(q)));
+$("#list").innerHTML=items.length?items.map(b=>{const p=P.find(x=>x.id===b.p);
+const F=[["1. What changed?",b.f1],["2. Original evidence",b.f2],["3. Why it matters",b.f3],["4. Who is affected?",b.f4],["5. What comes next?",b.f5],["6. Opportunity / risk",b.f6],["8. What to watch",b.f8],["My action",b.f9]].filter(x=>x[1]);
+return '<details class="brief" style="--c:'+p.c+'"><summary>'+esc(b.t)+'<div class="meta"><span class="conf '+esc(b.f7)+'">'+esc(b.f7)+'</span> '+esc(p.n)+(b.also&&b.also.length?' · also '+b.also.map(a=>esc(P.find(x=>x.id===a).n)).join(", "):"")+' · '+esc(b.d)+'</div></summary>'+
+F.map(x=>'<div class="f"><b>'+x[0]+'</b><div>'+link(x[1])+'</div></div>').join("")+
+'<div class="row"><button class="btn" data-e="'+b.id+'">Edit</button><button class="btn" data-x="'+b.id+'">Delete</button></div></details>'}).join(""):
+'<div class="empty">No briefs here yet. Choose New brief and record the first development you find, with its evidence link.</div>';
+document.querySelectorAll("[data-e]").forEach(x=>x.onclick=()=>openForm(x.dataset.e));
+document.querySelectorAll("[data-x]").forEach(x=>x.onclick=()=>{if(confirm("Delete this brief?")){briefs=briefs.filter(b=>b.id!==x.dataset.x);save();tiles();list()}})}
+$("#q").oninput=list;
+
+$("#fp").innerHTML=P.map(p=>'<option value="'+p.id+'">'+esc(p.n)+'</option>').join("");
+$("#fc").innerHTML=P.map(p=>'<label><input type="checkbox" value="'+p.id+'">'+esc(p.n)+'</label>').join("");
+function openForm(id){editId=id||null;const b=briefs.find(x=>x.id===id)||{};
+$("#formTitle").textContent=id?"Edit brief":"New brief";
+$("#fp").value=b.p||(cur!=="all"?cur:P[0].id);$("#ft").value=b.t||"";
+for(let i=1;i<=9;i++){const e=$("#f"+i);e.value=b["f"+i]||(i===7?"Unverified":"")}
+document.querySelectorAll("#fc input").forEach(c=>c.checked=(b.also||[]).includes(c.value));
+$("#formWrap").hidden=false;$("#ft").focus();$("#formWrap").scrollIntoView({behavior:"smooth"})}
+$("#newBtn").onclick=()=>openForm();
+$("#cancel").onclick=()=>{$("#formWrap").hidden=true};
+$("#f").onsubmit=e=>{e.preventDefault();
+const o={id:editId||String(Date.now()),p:$("#fp").value,t:$("#ft").value.trim(),d:editId?briefs.find(x=>x.id===editId).d:new Date().toLocaleDateString("en-IN"),
+also:[...document.querySelectorAll("#fc input:checked")].map(c=>c.value).filter(v=>v!==$("#fp").value)};
+for(let i=1;i<=9;i++)o["f"+i]=$("#f"+i).value.trim();
+if(editId)briefs=briefs.map(b=>b.id===editId?o:b);else briefs.unshift(o);
+save();$("#formWrap").hidden=true;tiles();list()};
+
+$("#week").innerHTML=WEEK.map((t,i)=>'<label class="chk"><input type="checkbox" data-w="'+i+'"'+(week[i]?" checked":"")+'><span style="font-weight:400">'+esc(t)+'</span></label>').join("");
+document.querySelectorAll("[data-w]").forEach(c=>c.onchange=()=>{week[c.dataset.w]=c.checked;S.set("ii-week",week)});
+
+$("#exp").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({briefs},null,1)],{type:"application/json"}));a.download="india-intelligence-backup.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+$("#imp").onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);if(!Array.isArray(d.briefs))throw 0;const ids=new Set(briefs.map(b=>b.id));briefs=briefs.concat(d.briefs.filter(b=>b&&b.id&&b.p&&!ids.has(b.id)));save();tiles();list()}catch(x){alert("That file isn’t a valid backup.")}};r.readAsText(f)};
+
+let FEED=null;
+async function loadFeed(){try{const r=await fetch("data/feed.json",{cache:"no-store"});if(!r.ok)throw 0;FEED=await r.json()}catch(e){FEED=null}renderLatest()}
+function renderLatest(){const el=$("#latest");
+if(!FEED||!FEED.updated){el.innerHTML='<p class="sub" style="margin:0">Live updates appear here once the site is hosted with the update job switched on. Opening this file directly from your phone won’t load them.</p>';return}
+const its=FEED.items.filter(i=>/^https?:/.test(i.link)&&(cur==="all"||i.p===cur)).slice(0,25),bad=FEED.status.filter(s=>!s.ok);
+el.innerHTML='<div class="meta">Updated '+esc(new Date(FEED.updated).toLocaleString("en-IN"))+'</div>'+
+(its.length?its.map(i=>'<div class="f"><a href="'+esc(i.link)+'" target="_blank" rel="noopener noreferrer">'+esc(i.title)+'</a><div class="meta">'+esc(i.source)+(i.date?' · '+esc(i.date.slice(0,10)):'')+'</div></div>').join(""):'<p class="sub">No items for this pillar yet.</p>')+
+(bad.length?'<details class="f"><summary class="meta">'+bad.length+' source(s) failed in the last update</summary>'+bad.map(s=>'<div class="meta">'+esc(s.name)+': '+esc(s.error)+'</div>').join("")+'</details>':"")}
+tiles();info();list();loadFeed();
+</script>
+</body>
+</html>

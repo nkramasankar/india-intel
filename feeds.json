@@ -1,0 +1,13 @@
+[
+ {"p":"gov","name":"PIB (all ministries)","url":"https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"},
+ {"p":"eco","name":"RBI press releases","url":"https://rbi.org.in/pressreleases_rss.xml"},
+ {"p":"inv","name":"RBI notifications","url":"https://rbi.org.in/notifications_rss.xml"},
+ {"p":"inv","name":"SEBI","url":"https://www.sebi.gov.in/sebirss.xml"},
+ {"p":"con","name":"PRS India (via site search)","url":"https://news.google.com/rss/search?q=site:prsindia.org&hl=en-IN&gl=IN&ceid=IN:en"},
+ {"p":"tech","name":"MeitY (via site search)","url":"https://news.google.com/rss/search?q=site:meity.gov.in&hl=en-IN&gl=IN&ceid=IN:en"},
+ {"p":"ind","name":"CDSCO (via site search)","url":"https://news.google.com/rss/search?q=site:cdsco.gov.in&hl=en-IN&gl=IN&ceid=IN:en"},
+ {"p":"ind","name":"FSSAI (via site search)","url":"https://news.google.com/rss/search?q=site:fssai.gov.in&hl=en-IN&gl=IN&ceid=IN:en"},
+ {"p":"glo","name":"MEA (via site search)","url":"https://news.google.com/rss/search?q=site:mea.gov.in&hl=en-IN&gl=IN&ceid=IN:en"},
+ {"p":"eco","name":"MoSPI (via site search)","url":"https://news.google.com/rss/search?q=site:mospi.gov.in&hl=en-IN&gl=IN&ceid=IN:en"},
+ {"p":"qol","name":"Health Ministry (via site search)","url":"https://news.google.com/rss/search?q=site:mohfw.gov.in&hl=en-IN&gl=IN&ceid=IN:en"}
+]
