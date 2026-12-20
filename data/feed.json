@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-20T17:23:28.841184+00:00",
+ "updated": "2026-12-20T21:36:15.194169+00:00",
  "items": [
+  {
+   "title": "NOTICE - Ministry of External Affairs",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xSDVaMklMUThUaERkNlRvelVnRDZVZ0g3b0Q4VmNPU2Q0ZDVIbUpBc2NNSFZxTDlfWkNGRzlQSWJ4SWRoOTlzS1R0YUNkWmN6MjcxcnIxRFlUMC15aEpGWWhhTHpVODJrN3dCWg?oc=5",
+   "date": "2026-12-20T16:59:17+00:00",
+   "p": "glo",
+   "source": "MEA (via site search)"
+  },
   {
    "title": "- MoSPI",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56eThwRUVmUG9NbTlUWU9iUkpfS280TFdjT2JhUmI3Mk1zWHY1NVhtWmRUbHI1U3RyR3FuY1N2Z0wzUm1wb28xTmtwTEZvLWpRRUU0MGhR?oc=5",
@@ -11,7 +18,7 @@
   {
    "title": "Fourth Meeting of BRICS Sherpas and Sous-Sherpas under India’s Chairship, Jaipur (December 19–20, 2026) - Ministry of External Affairs",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUdxTFlUdk12YU5lZDZlRjJOYWM1aTQwZDc3SGV6RkloNDBpZDVic2pmSXR0VzVmM0NTdmtSNE9IZ3VHYk50b2VDSGZNTVN2Z2libXA3ZXhrSFVtZGJMWEdGd2xVd2RHR21IWmlRMkRLSTlUa19iRngxQmEzbnhFWHRwbFM3LXNFU2lMbURNcDlVTUZkdnZCZkVUZHVDTTVrRjFMcC1UQ2ZERXlHQkhocWoxUkdjVEpQVF9TZ0t3S2UyRDFmRGFjOWJrT2FPLWpXa0VLXzk2alhJTzZj?oc=5",
-   "date": "2026-12-20T08:50:22+00:00",
+   "date": "2026-12-20T09:27:30+00:00",
    "p": "glo",
    "source": "MEA (via site search)"
   },
@@ -21,6 +28,13 @@
    "date": "2026-12-20T08:45:05+00:00",
    "p": "glo",
    "source": "MEA (via site search)"
+  },
+  {
+   "title": "171<sup>st</sup> Special SLBC Meeting for the State of Rajasthan",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+   "date": "2026-12-19T17:25:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
   },
   {
    "title": "11th India-Slovenia Foreign Office Consultations - Ministry of External Affairs",
@@ -51,11 +65,74 @@
    "source": "MEA (via site search)"
   },
   {
+   "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
+   "date": "2026-12-18T19:05:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
+  },
+  {
+   "title": "Auction of State Government Securities",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223",
+   "date": "2026-12-18T18:30:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
+  },
+  {
+   "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
+   "date": "2026-12-18T17:30:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
+  },
+  {
+   "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
+   "date": "2026-12-18T17:00:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
+  },
+  {
+   "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+   "date": "2026-12-18T17:00:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
+  },
+  {
+   "title": "Government Stock - Full Auction Results",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219",
+   "date": "2026-12-18T15:05:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
+  },
+  {
    "title": "Seventeenth Meeting of the India-Nepal Bilateral Consultative Group on Security Issues (December 17-18, 2026) - Ministry of External Affairs",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUTlQanJWdWVYdzk5MHU4VmVXSldkWnJLMFk5Zmp4dzdCbk95WFpxbG1uYkFRR1pZeFRzTzZORUlwbThydjk1Q2ZEbkJvNWthWTdaUm1DX3AxLTIya2I0c2pxNzY1Z1pOVjBQaENfSnpqVVB6Z3E4eC0ySkNKZmVMOE1kSm9LZjVkMmlpSTRoWWNPR19fVUNYRDFsclZ5UEtVUi10Ykg5V0ZHaENnMEJyd3J6QmE2NDYxUEN5U09QQkowTkJzTzAzNlBRc2xtc3hscTE2bWwyRHN1d1dIelo2V0pQT3pFQUk?oc=5",
    "date": "2026-12-18T14:47:06+00:00",
    "p": "glo",
    "source": "MEA (via site search)"
+  },
+  {
+   "title": "Government Stock - Auction Results: Cut-off",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64218",
+   "date": "2026-12-18T14:15:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
+  },
+  {
+   "title": "626<sup>th</sup> Meeting of Central Board of the Reserve Bank of India",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
+   "date": "2026-12-18T12:40:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
+  },
+  {
+   "title": "Result of Underwriting Auction conducted on December 18, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
+   "date": "2026-12-18T10:30:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
   },
   {
    "title": "Indian Navy and United States Navy Sign Memorandum of Arrangement on Mutual Submarine Rescue Support and Cooperation - Ministry of External Affairs",
@@ -135,18 +212,67 @@
    "source": "MEA (via site search)"
   },
   {
-   "title": "Prime Minister’s meeting with the Prime Minister of the Kingdom of Belgium (December 16, 2026) - Ministry of External Affairs",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSVVwT041ZURlNkNENUxKcDFwamwtNTNnb1U1UkVvQm1DSm5UaTFPcUZtdDZvdnNIdEotQzNWY2h0MzZXeVZJeGRRNnY5TDEwaVk4M2RMbnM1U1g1cjNxTTVxcjBPbUhZOF9qaVdiOTVVUmZUMU5FX1N0cVM1OFlsaGNQZnBXNUl3T0ZnNlpheWE5cnJTUlZPWjlVNzJhVTVuNFFjZzNZU2tVQVJqU1o0MEFDVm1xdUZaWUt5cnctY0tQN0FjWG9UZGhHZ0NnZ2Q3b2tGMw?oc=5",
-   "date": "2026-12-16T15:32:42+00:00",
-   "p": "glo",
-   "source": "MEA (via site search)"
-  },
-  {
    "title": "HMIS-Health Management Information System - Ministry of Health & Family Welfare",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rUlpWMkVFTVEyMW5jMVkxcmZnQnJyM0pQdFl2dDdSZTFReXFIb1RfU0FGTVp0MktsS1dZV1AtOTJpcnRZbGp6ZE5iQjNTV0U?oc=5",
    "date": "2026-12-16T08:00:00+00:00",
    "p": "qol",
    "source": "Health Ministry (via site search)"
+  },
+  {
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
+   "date": "2026-12-15T19:20:00+00:00",
+   "p": "inv",
+   "source": "RBI notifications"
+  },
+  {
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0",
+   "date": "2026-12-15T19:20:00+00:00",
+   "p": "inv",
+   "source": "RBI notifications"
+  },
+  {
+   "title": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
+   "date": "2026-12-15T19:20:00+00:00",
+   "p": "inv",
+   "source": "RBI notifications"
+  },
+  {
+   "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
+   "date": "2026-12-15T19:20:00+00:00",
+   "p": "inv",
+   "source": "RBI notifications"
+  },
+  {
+   "title": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
+   "date": "2026-12-15T19:20:00+00:00",
+   "p": "inv",
+   "source": "RBI notifications"
+  },
+  {
+   "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
+   "date": "2026-12-15T19:20:00+00:00",
+   "p": "inv",
+   "source": "RBI notifications"
+  },
+  {
+   "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
+   "date": "2026-12-15T19:20:00+00:00",
+   "p": "inv",
+   "source": "RBI notifications"
+  },
+  {
+   "title": "Swap Facility for FCNR (B) Deposits",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
+   "date": "2026-12-15T17:05:00+00:00",
+   "p": "inv",
+   "source": "RBI notifications"
   },
   {
    "title": "NCDC | MOHFW - NCDC | MOHFW",
@@ -175,6 +301,20 @@
    "date": "2026-12-14T10:30:00+00:00",
    "p": "eco",
    "source": "MoSPI (via site search)"
+  },
+  {
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+   "date": "2026-12-10T18:00:00+00:00",
+   "p": "inv",
+   "source": "RBI notifications"
+  },
+  {
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+   "date": "2026-12-10T18:00:00+00:00",
+   "p": "inv",
+   "source": "RBI notifications"
   },
   {
    "title": "Digital India BHASHINI Division/Digital India Corporation is currently inviting applications for the Language Expert & Engagement Manager positions purelyon Contract/ Consolidated basis - Ministry of Electronics and Information Technology",
@@ -373,6 +513,13 @@
    "source": "MeitY (via site search)"
   },
   {
+   "title": "FoSCoS - FSSAI - FoSCoS - FSSAI",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13MnFwUkQ0UFo1S29DbVdCT2RXNWZFWk9LSElwVkNzTHNWLVcwYzZoMUxpR0hBNEtYaUotNnh2Nkd3N3o1ZHJWbU40b3lmZ3RmZmRTWkJSLTBybGdUdnJvQVJkWVFMSmN2REhTWjM2UmgzZHIyc29STHVWNXg?oc=5",
+   "date": "2026-11-18T19:46:07+00:00",
+   "p": "ind",
+   "source": "FSSAI (via site search)"
+  },
+  {
    "title": "GENESIS Investor Connect Series - Ministry of Electronics and Information Technology",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GOVY2akloeU81M2VfWmlObTFQTjRXYTBrUzlMR3RJZWQ1YU11LXNJbG1fb3cxUjBVU1pGZFozdzhCVzZoQ0hxT0c3UTRLV3pOR2E2bXlEMlBsSEtpbDNqZ291TWhiWmM?oc=5",
    "date": "2026-11-18T11:29:17+00:00",
@@ -394,7 +541,7 @@
    "source": "MoSPI (via site search)"
   },
   {
-   "title": "National Metadata Structure - Ministry of Statistics and Program Implementation",
+   "title": "National Metadata Structure - MoSPI",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM18yUldaOU55bVl4NkdVUWhqYTdVUm5VaHFyekFtcWZ2LU1ZeVNMUDlWMmpOSlFJMnJRckhwcE91aUttNE5jbXlqckw4MjJxazQ5bTg4eEVsNjkxTzJDcWd3Q3Q0WHE1RlZ6X19QNHlMaUxnVlNucG5jZ2M5WjFkOGVLM0o3WnZGdHJvSkdiV0lfTzlEd05Ib2huMkV2V0Q1cVNuR0REQ21sNVk?oc=5",
    "date": "2026-11-10T23:37:47+00:00",
    "p": "eco",
@@ -478,9 +625,9 @@
    "source": "FSSAI (via site search)"
   },
   {
-   "title": "FOOD SAFETY OFFICERS - FSSAI",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc01xWDNfUTZaei1haDduUzk2NkswTnYtQy02U0h3WUtUYUlQYU03QzgzZVFnWVdsV1NFR215MkhlMUZzNDZVYy1WNUxCc0JabEdlQV9zRDlEM1laMmhvMXdvWVNWVThvdjByOFNIdHJ1S09QdlVyYTZ5azd1dTBQQkc1OFhkdkhYTmRITkJENFNDUlNYQ1I5XzRPMVZTVTg1cDIyRA?oc=5",
-   "date": "2026-08-07T11:58:02+00:00",
+   "title": "Food Safety and Standards Authority of India - FSSAI",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16djBSTDIwWVNFVUpIWFhjSkl4YzNOd2xLcDhGZ3g2WHk3Nm8wVndkaF9JaHQ5Qkplc3VKNDlic0RVZG5rNjFaSE02VG5waDNPMGc?oc=5",
+   "date": "2026-09-03T06:37:49+00:00",
    "p": "ind",
    "source": "FSSAI (via site search)"
   },
@@ -604,23 +751,9 @@
    "source": "PRS India (via site search)"
   },
   {
-   "title": "The Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India Bill, 2025 - PRSIndia",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWTF1SkxwTGkwVjVIQVNqaTVWUDJzeVBnbEhSaTRQRkFRbjZBSmQ3YlJIdXdEaGctdnU2d3VvX0hzZUpvN3d2TmdGOUZxbEtwN3loNl9tVU5FSTdMUk4yVXM4dXVGWFVvTkUzMlZYYkdfME9pRGF0aVFQQV9TVjZidkVMVks5XzZpRmRfd1A2ZTl0MXRGZzU0akxTaThxMmxTbXdlSkF3THRPOVVTZGEyUjIxV0hnV2taY3NXTjBicmw?oc=5",
-   "date": "2025-12-15T08:00:00+00:00",
-   "p": "con",
-   "source": "PRS India (via site search)"
-  },
-  {
    "title": "Draft page of file with number RCD-15001/6/2021-Regulatory-FSSAI - eOffice - FSSAI",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPblV0eUpwOTZ0MEtqNXVQRHp0MTktS2ktck55UVVZN2QyVG85U1dSZjhjOERDRlluOWhscl9mdnllU1o5UDdtNXRGczViOWxuNlF0SlNZV1Z0SXFybFRuR1RCM1d1dTRNQVByN2hwWFJucElMNGtMYU9MZ3ROVklORGZiVjFVb1piUURwT0hzTVg0akJmTTR2ekJR?oc=5",
    "date": "2025-10-15T07:00:00+00:00",
-   "p": "ind",
-   "source": "FSSAI (via site search)"
-  },
-  {
-   "title": "FOOD SAFETY AND STANDARDS (LABELLING AND DISPLAY) REGULATIONS, 2020 CHAPTER 1 GENERAL 1. Short Title and Commencement. -(1) The - FSSAI",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZlFaWmppcnB1VUJoT0lpZ3p6Sm5zRXpETnFZaTFRbGlLUmFGNU5mSkxiV3VjQXU2UHRHMWxtN0I1SmhoNk1EME5kNjFIVVFIcEF5V0kydkRtMHp4WTJtcnJDVWJHRk96cl9acFMxMlh5ZU8tLWd0WWNkcFlGeWdDQzRzWU1VMk1SQVRzb1ozUDc2TVVZaDZhbzJmWHZ2MnhJY2c?oc=5",
-   "date": "2025-09-09T07:00:00+00:00",
    "p": "ind",
    "source": "FSSAI (via site search)"
   },
@@ -677,6 +810,13 @@
    "title": "Untitled - PRSIndia",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTWJIMkpsYmdzbU9fX01OYnhGV1dVZm9JcThuUlZheXpyX1hxMXZGSzJWMkVMWl92dmEzWVprbFpROXA0ZFRJT2EwQkQxVEtuOFd6SlNYd0p6aWl1cVZBMUhPQjh6Z2lhWV9nUm04aXRRdkJfVGcyeVNYOEo3TUtEV0FBMklHSHBNVWk4ck9tYw?oc=5",
    "date": "2024-09-02T07:00:00+00:00",
+   "p": "con",
+   "source": "PRS India (via site search)"
+  },
+  {
+   "title": "Demand for Grants 2024-25 Analysis : Defence - PRSIndia",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUXgwR0lzallzWjJjMk45Znp6bVctVEE3aHlsZEtZYzZwWm9PVFNLcEx0SFpYMW5ySndMMzk5QzNmSVNnUkRySXdmdDdBb2gzNlZVV2RkUWpvTWxKZ3NKb21lQTJ2d1ducUZSTVQ3ZnFva0JvTkJ2Z2JMVzA5VHZvS05xUGRpUDk5bTBLbHMydy1CNUU?oc=5",
+   "date": "2024-07-26T07:00:00+00:00",
    "p": "con",
    "source": "PRS India (via site search)"
   },
@@ -850,13 +990,13 @@
   },
   {
    "name": "RBI press releases",
-   "ok": false,
-   "error": "HTTP Error 418: Unknown Code"
+   "ok": true,
+   "count": 10
   },
   {
    "name": "RBI notifications",
-   "ok": false,
-   "error": "HTTP Error 418: Unknown Code"
+   "ok": true,
+   "count": 10
   },
   {
    "name": "SEBI",
