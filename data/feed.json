@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:47:39.309952+00:00",
+ "updated": "2026-12-23T22:55:44.713365+00:00",
  "items": [
   {
    "title": "Treasury Bills: Full Auction Result",
@@ -7,6 +7,13 @@
    "date": "2026-12-23T15:40:00+00:00",
    "p": "eco",
    "source": "RBI press releases"
+  },
+  {
+   "title": "India strongly condemns air-strikes by Pakistan on Afghan territory - Ministry of External Affairs",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmVGeUNTUTYxQW4zTzRvSFJmVFo3OExxcGNCY1hFaVRVNDBGQjVjSHd3MlR5aWQybUxxekdkc0pDWksxWXU3MHhlakk0bFRxWm5hQXRWVEp2WUlBZG9Xa1FlV0FIdVFjQlhyNDNBeFdBMlZxWTFTSzJJOG04R3JHaGc5aXEwamJ3U3pwUTQyUjgwTmpLbFFfMmNYaEFQclRQb3ZyVnpyc2p3WnFlQnFyMmIzdjZ6VjFocFBv?oc=5",
+   "date": "2026-12-23T14:33:05+00:00",
+   "p": "glo",
+   "source": "MEA (via site search)"
   },
   {
    "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
@@ -177,7 +184,7 @@
    "source": "Health Ministry (via site search)"
   },
   {
-   "title": "Government of India - Ministry of Electronics and Information Technology - Ministry of Electronics and Information Technology",
+   "title": "India AI is currently inviting applications for the GM – Coordination position purely on Contract/ Consolidated basis - Ministry of Electronics and Information Technology",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTTMtU1NaOXBoaEJvOHJlQk05dGhGS2RFX1hVSDZuRFZlMkdLZ09PRGlta2tndGEyeS1ubjc0MGhEQ3dtMjJKckZCZDdVYllLcm02UTk3X0EwMm5rR3Q0TUZRTGVxZktQVk5sRHNPR0lEX29fbnJlY0ZFbVdlUGdTWmpWUTltNmxoSHVfdFZuNEhCV21yWTFjTU9qNU5ORE11a1B2eVlRUkpXSDFQS1V0bWlyNGpyano1b0N5MjFLaGxNQXkxaVA3azl2RkNQNHYtam4tdXcwY2ZuMm1HRy1LTURtZHhTdlJON2ZBLWNwUU9VZ1VaX0pkS0JtemJ2WmJxbk5LUWMzTkF6Wjg?oc=5",
    "date": "2026-12-22T07:55:31+00:00",
    "p": "tech",
@@ -331,13 +338,6 @@
    "source": "MEA (via site search)"
   },
   {
-   "title": "Statement on the attack on a commercial vessel off the coast of Djibouti - Ministry of External Affairs",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQW0yUXY1bE1ZREFUUUp5blUyd21LVURMbHJJSU05R3AwUGJET0dyV1htVUdNQkltS2tQRG1aR3c3bVVVTWtLQzhGeG1xZUVJZ3prNjVmSGowTlN6TmlySEIxLXdwTTgwa3o4eU40RGkyUmNjQ25WZVIxaGw3c1RfZHRNekw5ZnpMeVBkc1R2WTRGZVN2RTdOV1NocHEwczZ1UFpzZlFYTXVEYnBkYi1wYzU5SjZVLTNXWFJOdlFhS0NOUEU?oc=5",
-   "date": "2026-12-17T08:51:58+00:00",
-   "p": "glo",
-   "source": "MEA (via site search)"
-  },
-  {
    "title": "National Malaria Elimination Programme - IHIP-Integrated Health Information Platform",
    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1FVy1pd041Nk4weXNFaDJJWXJpekxNeVJYTXVzaEpKUXd5X1RjUkJNdVh1LUU2c1pnRy0ydVowbXhXamlw?oc=5",
    "date": "2026-12-15T08:00:00+00:00",
@@ -345,9 +345,16 @@
    "source": "Health Ministry (via site search)"
   },
   {
+   "title": "NCDC | MOHFW - NCDC | MOHFW",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5USHdEd3hrcThZQjVlY3Y2THQ2VU1xcVlOWWQyR0N2bWdRSndLM2RJWjFqLXRVV1R4alp1bVc0ZlBfWi1CQWp2M1E5NkdtOUtmSklzTVl0bEZ3ZVpyNFdzVEdEN001MVVMTm53?oc=5",
+   "date": "2026-12-15T08:00:00+00:00",
+   "p": "qol",
+   "source": "Health Ministry (via site search)"
+  },
+  {
    "title": "Highlights - MoSPI",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdWRqcFhmcmkwMFVLajk1MG14ZVRyWjlfVkpaeFNpcW94WGt0MzNLbmsxTkY0eTVrV1Q4OWxxUEgyNFBmQ1BZR2JzQmc2djUwX3ZXLXdtSjlHbXJDZ2FEWTJZTFlxQzNxc1FOajdvWV9LVWtOSmVIUks4bWZqSlN1YTZ2T094NThPVHI1d0F4aUFGb3Z6dHQ2NmN2WmU4WnZITVJUWHZjTGk3cTZYLVJ4b1M1Qk9kR20weHlVR2hB?oc=5",
-   "date": "2026-12-14T10:30:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYkZEVVFDcUpWY3RyRk42U004dHp5MVlreU1VRVF6ak9zSDNQdGU4WFhwbkVWZnFMZTVYcGlSNHhlSnFWTzN0djRHb2szVzkza242RkMtM0Z3aE5GMDg1ek0tNGw5NEhrTGo3bzY5RHJOcGJ6TTgyTTk5OUItak5wZzVhRFJNS0FXY3Q3OGhNNEVobE5MLTFYdGVvaF9aek9oakx1eVpsQVJybzBoSTFVcFIwUGdHWE11WU1YUU5NTHV0Z3J3MkdGQVBiXzFfbDk1WWhJaDNOSTFBSzBtd2V4alNXNElIUk5mRlZ6NA?oc=5",
+   "date": "2026-12-14T11:00:48+00:00",
    "p": "eco",
    "source": "MoSPI (via site search)"
   },
@@ -487,7 +494,7 @@
   {
    "title": "Direct Recruitment to the Post of Scientist ‘B’ - Ministry of Electronics and Information Technology",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPekxkTGFQZnkzWjktVERkcW9sdGFvaHFjVThjTW1KVldTeFRTYnhjTFFoYmtobi1OZW53MjY1dTlfa2xPM0c0LXI1Q2ZRSTQ2VDVrcXNoamJfSGJjRnZ6amFfUkhQQ3hUdzRaV1JudDN3SGcxOTM3QTB1emVySHc0NUY2WHhpRXNoUlVhdWt6akpOMS1XQTR5STNvNkFLbWo1XzVQbzlsUVJreldfeURZ?oc=5",
-   "date": "2026-11-27T15:51:41+00:00",
+   "date": "2026-11-27T08:00:00+00:00",
    "p": "tech",
    "source": "MeitY (via site search)"
   },
@@ -520,7 +527,7 @@
    "source": "MoSPI (via site search)"
   },
   {
-   "title": "FoSCoS - FoSCoS - FSSAI",
+   "title": "FoSCoS - FSSAI - FoSCoS - FSSAI",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMHp6WHNYakl3VVo1RTFqREloZVMwbGJ0ckpHandZT2o0YmJ6djBrMndSRUNRVlNfTXl5S2k1U3J6TE9LbFRNS2JFc2U0bkVuazdsUXZyTGhLRHRnQUNaWHZLQXEwY3JNbkE4bExtYmhST0tBX2NDTW9kZnJWbnIyUjZqSmdqb2EtSUpoUlNUZG8?oc=5",
    "date": "2026-11-20T04:52:17+00:00",
    "p": "ind",
@@ -544,13 +551,6 @@
    "title": "FoSCoS - FSSAI - FoSCoS - FSSAI",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02LU9QdHJTNEIwWFg3V2RTSGVJZmpNc0Zralp0WWFpZVkxenZkVW52WVJKem1RaC1RRmhFbUxnT1FmUlNNSnZRVzJpUFpVMmI5cWxTa0R3SWU5NW8xWmRlSXFlVnFFeGh3Q2c?oc=5",
    "date": "2026-11-18T23:45:14+00:00",
-   "p": "ind",
-   "source": "FSSAI (via site search)"
-  },
-  {
-   "title": "FoSCoS - FSSAI - FoSCoS - FSSAI",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13MnFwUkQ0UFo1S29DbVdCT2RXNWZFWk9LSElwVkNzTHNWLVcwYzZoMUxpR0hBNEtYaUotNnh2Nkd3N3o1ZHJWbU40b3lmZ3RmZmRTWkJSLTBybGdUdnJvQVJkWVFMSmN2REhTWjM2UmgzZHIyc29STHVWNXg?oc=5",
-   "date": "2026-11-18T19:46:07+00:00",
    "p": "ind",
    "source": "FSSAI (via site search)"
   },
@@ -632,18 +632,11 @@
    "source": "Health Ministry (via site search)"
   },
   {
-   "title": "National Tobacco Control Cell (NTCC) - National Tobacco Control Programme",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1RVGFzb1lvS1FQaUdBOU5QbTlsZVZ0WUJRcDhqSXp3MUhxLVRIQXNVLS04UHRyRkJhdEVzcm1ZRVBUajd6?oc=5",
-   "date": "2026-10-28T07:00:00+00:00",
-   "p": "qol",
-   "source": "Health Ministry (via site search)"
-  },
-  {
-   "title": "In October 2026, Index of Industrial Production recorded an 13.2% year-on-year growth, supported by 14.3% growth in Manufacturin - MoSPI",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYURvcVhLY0NDNjg5Ymh0c2dyUW9UazNNUnZuNjZEMVVHWnVzQ0VUUWVKUTlhcTJWWkdRQjRFSlh6Nkh6cE1wU2NmR3ByYktpWFNSTGVZLVROSGI2eWQ0dkR6dHduRllweHpaWnZLVEtYdUVDVHVvQWRsX3NMN2daN2JlaWRDTTViS1UzWVVsZDJZMVRwZlFXSEwyR2RqTG1LaEJadE1UWDB3WlFRSmJxMThuVXRYcnNXZWZyODJfR1F0TW9OeGUydkgxYXRKaUdtbEljaTRHS2kxRjdSeVVoZklB?oc=5",
-   "date": "2026-10-25T07:00:00+00:00",
-   "p": "eco",
-   "source": "MoSPI (via site search)"
+   "title": "Ask Me Anything (AMA) - GENESIS Pilot 2.0 - Ministry of Electronics and Information Technology",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ydGtxd1JwdkRFOEVDaUNBMTMwb0VrZFc0bTRpNnhuVW92Q2JpOVFQMzN0T2ZUdHFJZmRGczV4ME9scE52cktMYnhyd0lNaWlRWjhVNU1VUDg2dXBqSnRyVA?oc=5",
+   "date": "2026-10-21T09:17:20+00:00",
+   "p": "tech",
+   "source": "MeitY (via site search)"
   },
   {
    "title": "MPMS - Ministry of Electronics and Information Technology",
@@ -681,13 +674,6 @@
    "source": "MeitY (via site search)"
   },
   {
-   "title": "Our Organisations - Ministry of Electronics and Information Technology",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RdTgxVXVLcW0ySmNXWDBOZTVDTXUyTDBKTkZoZzM0N1RuQTJLYm9FQS16ejdMdlY1OE1PNFdaN3pYWW5wQzlfcGNfdF9wVERWaFdYX2JDLWU5M0JfZXE0?oc=5",
-   "date": "2026-10-12T07:00:00+00:00",
-   "p": "tech",
-   "source": "MeitY (via site search)"
-  },
-  {
    "title": "MeityStartupHub - MeitY Startup Hub (MSH)",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAxdjVTMGptdlJyeHhwZGNEUEJLbEQzM041NDRhMDNzMlM5NlN3bl9ZSjVlS1RxMjkySUdIcVpHV1Z2ZkJaS1VOQw?oc=5",
    "date": "2026-10-03T12:22:34+00:00",
@@ -698,6 +684,13 @@
    "title": "PRESS NOTE ON Annual Survey of Industries: Insights from ASI 2024-25 (Survey period: October 2025 to June 2026) - MoSPI",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYWZ2R0N1MVZYbkR3QUNVdE93MmNSbkdGMkwtNXdtc0ZsV3o0cjFCRWd6TFRjUXJjOTliUWFZeVVEb3Zxb19XV2dXaFZuNXZpQ3BWQzNJZV9FV0dlOXEzNENXYllSUGZnYkpXYm85WWZYbkkzWmtXNTRWaWNmQ0VGc0tmXy1YaXZBQVR0em8yT3p1OURIc0N1SHhPV1F6MkxoUmhUQU16YXNidXV5eFF0TXVKelZHYjEya3VCT3FQTjNHMm5LQlViNHl3VXh2RkhjaHFNcDU5em1XMjFaNW1F?oc=5",
    "date": "2026-09-30T07:00:00+00:00",
+   "p": "eco",
+   "source": "MoSPI (via site search)"
+  },
+  {
+   "title": "SEPTEMBER 2026 - PAIMANA",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHVFMEFsMjk0SkVuRWhhNklabHR1REZXc3NpWlFycEFsY1FHVnRaNHdqYUN1UDFtZ2ZuX1g0YlJCazRJVFlIbW9Xdi1CTk5ndFdTekMtMmxvOW5Rb2Z6OUpZZnBpa2w2WGFMcFZxQ0R4MU9lSVgyUUNuelJqVlNFbURIQWlURmVXNldobzdxWi1OQQ?oc=5",
+   "date": "2026-09-24T07:00:00+00:00",
    "p": "eco",
    "source": "MoSPI (via site search)"
   },
@@ -721,6 +714,13 @@
    "date": "2026-07-27T07:55:09+00:00",
    "p": "con",
    "source": "PRS India (via site search)"
+  },
+  {
+   "title": "FSSAI directs stakeholders to discontinue the use of newspaper for packaging or serving food products - FSSAI",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKbF9Jb1pSRVZmZEQzbWhkR21QQnplV2VDbGpRTDdCekVyYVlrSXZJb3RUVk11MVByUjJJRzc2bno1ek05WHJhUWpqU0kxekt4S2VhVWRaQkRPb1IwT2t6OGJLTjcyLVZITFpaNVI4TWxaMXEw?oc=5",
+   "date": "2026-06-05T07:00:00+00:00",
+   "p": "ind",
+   "source": "FSSAI (via site search)"
   },
   {
    "title": "Untitled - CDSCO",
