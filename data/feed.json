@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-24T06:02:23.604392+00:00",
+ "updated": "2026-12-24T13:51:41.054205+00:00",
  "items": [
+  {
+   "title": "Auction of State Government Securities",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
+   "date": "2026-12-24T18:45:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
+  },
+  {
+   "title": "RBI Bulletin – December 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+   "date": "2026-12-24T18:20:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
+  },
+  {
+   "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+   "date": "2026-12-24T17:15:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
+  },
+  {
+   "title": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
+   "date": "2026-12-24T17:05:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
+  },
+  {
+   "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
+   "date": "2026-12-24T16:50:00+00:00",
+   "p": "inv",
+   "source": "RBI notifications"
+  },
+  {
+   "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+   "date": "2026-12-24T16:50:00+00:00",
+   "p": "inv",
+   "source": "RBI notifications"
+  },
+  {
+   "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+   "date": "2026-12-24T16:50:00+00:00",
+   "p": "inv",
+   "source": "RBI notifications"
+  },
+  {
+   "title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
+   "date": "2026-12-24T16:25:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
+  },
+  {
+   "title": "Government Stock - Full Auction Results",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
+   "date": "2026-12-24T15:25:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
+  },
+  {
+   "title": "Government Stock - Auction Results: Cut-off",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249",
+   "date": "2026-12-24T14:15:00+00:00",
+   "p": "eco",
+   "source": "RBI press releases"
+  },
+  {
+   "title": "Statement on attack on a Nicaragua flagged commercial vessel in the Strait of Hormuz region - Ministry of External Affairs",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOR3M1SlBnWUlxSG93eXZzRXBmYWtRclZwTWxzN3NWc3dLbC1YWW56clloeTZlcGh6STc5azdYSng5YlhqZVBXd1BVSDJkS2otaFYyZnVDNmJwUGtxRk91dF9jM1g4TDhQdE5wXzN2aFZLNlk5VTJNMmZtVzlxakVJX0ZZamRwQ0ItMnhKbnhrLWhTblZTT01xcDlmWjJOSnlpNVdUTzlyWFRyQXBBVVZFYXl1UVBkbzlraU11RnlzXzc0YTExb3ZfVG1MRGd1NXY5d1JGa3BMUnM5cWJf?oc=5",
+   "date": "2026-12-24T12:54:03+00:00",
+   "p": "glo",
+   "source": "MEA (via site search)"
+  },
+  {
+   "title": "- MoSPI",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56eThwRUVmUG9NbTlUWU9iUkpfS280TFdjT2JhUmI3Mk1zWHY1NVhtWmRUbHI1U3RyR3FuY1N2Z0wzUm1wb28xTmtwTEZvLWpRRUU0MGhR?oc=5",
+   "date": "2026-12-24T12:03:43+00:00",
+   "p": "eco",
+   "source": "MoSPI (via site search)"
+  },
   {
    "title": "Result of Underwriting Auction conducted on December 24, 2026",
    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
@@ -16,9 +100,9 @@
    "source": "RBI press releases"
   },
   {
-   "title": "Digital India Corporation is currently inviting applications for the Cloud cum DevOps Engineer positions purely onContract/ Consolidated basis for Vande Mataram project - Ministry of Electronics and Information Technology",
-   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOYUw0ajBKWl9nUEdqWWg5SlV2eXBkY3E3SjA4akE2RkE1S0RYeUNjdHF1T0FpTHlJZ1lZalZjVWgwN1Q0d1JiUEVmWElBU1ZNSGhrS3AxdHFJdGRVcEpvMGVybkNBRGdReGRsTHNXVnQ1ZFFiWlNmdkxaVU1MeF9SN192c193VHkwbnhUQUZCbWI0dVBrcElRdTFOcGRYNlI1WWt4SHc0R2pPcS1mYlRQMzJfanJZMVRSbTdIVDdMRU5wWFd3R0s3bWlQb2FZVVB1V3pfYTlvNVRLVjMxdk5NYkJoVUdoelpiM1hvd0h0SnhfU2tDbTl3ekE4WGVQcm14cVd5ZGhlRzZuMnpyUDJBNkJaazNLdXppYm5FY3lOTGZSMG55cHlrWFdCYV9ia05QXzRZTGY1NG8wU194cVh2UWluNV9kdmpnYXVFZkxReFlCQQ?oc=5",
-   "date": "2026-12-24T05:44:18+00:00",
+   "title": "Digital India Corporation is currently inviting applications for the Sr. Associate - Projects and Assistant Manager - Ministry of Electronics and Information Technology",
+   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOY1lXQUctUkg5ZUxFalptNk40YktpSWtCQktyRlJCbzctYkczUURIbFVmZXhGNmY1Tmh1WGhkWExqS0xrV2pMVUlWMmRjeVhfLXF6V0RHelRTWUJGUkZfSGNiaks5NHQwMk1CNHk4TEdsQ2s1bWFrZThUcXFKVC12NmsyWS1aOWlYZXlwc08yRGtMVHJqenF6SS1PU2djQUVIZXEtT3MxNVBzM3gzZ0ZkUEdSRmJ2cTA3TDNicGJWREVMRWNqNDBqbWpVdlJvbGxQLXpyaVEwRVVuV3NnMjE4bEtXZHhzTHRCQTNfRmVIM29lMlkwOWtmZjBZaGZ6VVR5MFVENU52ZktFUUtDT19wUWZHbVZWTmFqQm9MRm9mMGpsRXk1LW0zMHpKa2hsaGVvb2V3ZTc1MzRoeS1OVXNZTnliUkRIQ0wxVmdKYjIwenVTNnA3ZFZZaVk5NGhsbkFuOFFvRGxGdFdrZw?oc=5",
+   "date": "2026-12-24T07:07:25+00:00",
    "p": "tech",
    "source": "MeitY (via site search)"
   },
@@ -35,62 +119,6 @@
    "date": "2026-12-23T15:17:38+00:00",
    "p": "glo",
    "source": "MEA (via site search)"
-  },
-  {
-   "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245",
-   "date": "2026-12-23T13:55:00+00:00",
-   "p": "eco",
-   "source": "RBI press releases"
-  },
-  {
-   "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
-   "date": "2026-12-23T12:00:00+00:00",
-   "p": "eco",
-   "source": "RBI press releases"
-  },
-  {
-   "title": "Underwriting Auction for sale of Government Securities for &#8377;33,000 crore on December 24, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243",
-   "date": "2026-12-23T11:25:00+00:00",
-   "p": "eco",
-   "source": "RBI press releases"
-  },
-  {
-   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64242",
-   "date": "2026-12-23T11:05:00+00:00",
-   "p": "eco",
-   "source": "RBI press releases"
-  },
-  {
-   "title": "Result of the 14-day Variable Rate Repo (VRR)  auction held on December 23, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64241",
-   "date": "2026-12-23T10:20:00+00:00",
-   "p": "eco",
-   "source": "RBI press releases"
-  },
-  {
-   "title": "- MoSPI",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56eThwRUVmUG9NbTlUWU9iUkpfS280TFdjT2JhUmI3Mk1zWHY1NVhtWmRUbHI1U3RyR3FuY1N2Z0wzUm1wb28xTmtwTEZvLWpRRUU0MGhR?oc=5",
-   "date": "2026-12-23T10:09:24+00:00",
-   "p": "eco",
-   "source": "MoSPI (via site search)"
-  },
-  {
-   "title": "Money Market Operations as on December 22, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240",
-   "date": "2026-12-23T09:00:00+00:00",
-   "p": "eco",
-   "source": "RBI press releases"
-  },
-  {
-   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64239",
-   "date": "2026-12-22T19:10:00+00:00",
-   "p": "eco",
-   "source": "RBI press releases"
   },
   {
    "title": "Transcript of Bi-weekly Media Briefing by the Official Spokesperson (December 22, 2026) - Ministry of External Affairs",
@@ -156,27 +184,6 @@
    "source": "RBI notifications"
   },
   {
-   "title": "Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13798&Mode=0",
-   "date": "2026-12-22T15:35:00+00:00",
-   "p": "inv",
-   "source": "RBI notifications"
-  },
-  {
-   "title": "Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13797&Mode=0",
-   "date": "2026-12-22T15:35:00+00:00",
-   "p": "inv",
-   "source": "RBI notifications"
-  },
-  {
-   "title": "Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026",
-   "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13796&Mode=0",
-   "date": "2026-12-22T15:35:00+00:00",
-   "p": "inv",
-   "source": "RBI notifications"
-  },
-  {
    "title": "Suo-moto Statement by EAM Dr S. Jaishankar in Rajya Sabha on the Visit of PM to the Czech Republic, Canada, the United States and Belgium (December 22, 2026) - Ministry of External Affairs",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wWVl6TkZqenlRR2RDVGJEQ2IxTWNfTWZydndSUGdndTVMMGZ0cVhzYWpLRFl0cU5hcm1KbXVMVEV2NlJ3TGk3TUhsOUJuUVZBalpha1VuWXh1UXVkb01oVGRB?oc=5",
    "date": "2026-12-22T13:25:06+00:00",
@@ -184,11 +191,11 @@
    "source": "MEA (via site search)"
   },
   {
-   "title": "India AI is currently inviting applications for the GM – Coordination position purely on Contract/ Consolidated basis - Ministry of Electronics and Information Technology",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTTMtU1NaOXBoaEJvOHJlQk05dGhGS2RFX1hVSDZuRFZlMkdLZ09PRGlta2tndGEyeS1ubjc0MGhEQ3dtMjJKckZCZDdVYllLcm02UTk3X0EwMm5rR3Q0TUZRTGVxZktQVk5sRHNPR0lEX29fbnJlY0ZFbVdlUGdTWmpWUTltNmxoSHVfdFZuNEhCV21yWTFjTU9qNU5ORE11a1B2eVlRUkpXSDFQS1V0bWlyNGpyano1b0N5MjFLaGxNQXkxaVA3azl2RkNQNHYtam4tdXcwY2ZuMm1HRy1LTURtZHhTdlJON2ZBLWNwUU9VZ1VaX0pkS0JtemJ2WmJxbk5LUWMzTkF6Wjg?oc=5",
-   "date": "2026-12-22T07:55:31+00:00",
-   "p": "tech",
-   "source": "MeitY (via site search)"
+   "title": "JANANI - Ministry of Health & Family Welfare",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE83Wm5VTG1hSGtSNWd6eWc5TXBZcDE4SGczeVRkZWdwaWJoSVRtaWxmYjliYmJLS2RzV0piQmU4U21VZw?oc=5",
+   "date": "2026-12-22T10:04:42+00:00",
+   "p": "qol",
+   "source": "Health Ministry (via site search)"
   },
   {
    "title": "Statement on baseless allegations made by Pakistan - Ministry of External Affairs",
@@ -282,6 +289,13 @@
    "source": "Health Ministry (via site search)"
   },
   {
+   "title": "Fourth Meeting of BRICS Sherpas under India's Chairship, Jaipur (December 19–20, 2026) - Ministry of External Affairs",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcy1TbV9qbkJuallBMGFkN01zd3lQRDRIUnZ2UXFCaHZXb3piYmNRZ1dreXpYYXdIUnFvYkFTNGJsRE5OYXhQQ2EwSi1HelJhQTcwRWdEbzJpeHcyVVg0T3dLeGV1ekJITmdSWDN4aXRWNkVzTkQ4cWFuTFlITkx0TVJDcGwwRk5BeVNhUWJJZkY1MktfZlRVMmFnTWJvRVYwQzh3amRjTHRzR1Y3eDV5VE1VTHJXQnpiNmNnYURFQlpsUjJIckZv?oc=5",
+   "date": "2026-12-19T07:37:25+00:00",
+   "p": "glo",
+   "source": "MEA (via site search)"
+  },
+  {
    "title": "PM speaks with Prime Minister of Israel - Ministry of External Affairs",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZUN2WWREODJ6dlIxTXc0aGJqRkV1eG1LVGxUT196Ri1leF9JbDBPR2x3LTZwSzRFZEZZVkJ0VHpQdkZHWDl6VDl2V0tXaXBJQjM2dmNKYVVLcGhDNExFbTZpMllCdUNjcnpwM3E0Q2lyemZSUU9COTNjRk9ycl84Y0NUVWNZSWlsbUtZZWpnbzE?oc=5",
    "date": "2026-12-19T06:17:06+00:00",
@@ -303,6 +317,13 @@
    "source": "PRS India (via site search)"
   },
   {
+   "title": "HMIS-Health Management Information System - Ministry of Health & Family Welfare",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rUlpWMkVFTVEyMW5jMVkxcmZnQnJyM0pQdFl2dDdSZTFReXFIb1RfU0FGTVp0MktsS1dZV1AtOTJpcnRZbGp6ZE5iQjNTV0U?oc=5",
+   "date": "2026-12-18T08:00:00+00:00",
+   "p": "qol",
+   "source": "Health Ministry (via site search)"
+  },
+  {
    "title": "Indian Navy and United States Navy Sign Memorandum of Arrangement on Mutual Submarine Rescue Support and Cooperation - Ministry of External Affairs",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNnhnbmxMaE5nejliVTFIWWhya0pqdDRGeHBIMlQ4TUExaVB4Q252b2p3OG9iejl6Z0NpTzBWU2NHMUp5QUJuZEN3RC1xcVRlZjV1UzNTYlA0T3IxbkNFaTUxQnVDTmRpNlpKYVNmYUZENE5aMDQyY3UxUmtMTFBhOUc1VlNHdHFtcnlzZUxRakhiUVZPSGxOcjNyU1AxZ2VuY0hfUG9oZVFBUHk0eW01T1A2elM5N2p6V2h3NDloRVlTRUltSnhYdi1PVnhvQTJjMU5kdVE4OWcwX05mbTFJWlI0bjBncU5FTnIya0c1ZlFFa0VPdnV3?oc=5",
    "date": "2026-12-18T05:29:30+00:00",
@@ -310,18 +331,25 @@
    "source": "MEA (via site search)"
   },
   {
-   "title": "Transcript of Special Briefing by Minister of Commerce and Industries in Brussels (December 16, 2026) - Ministry of External Affairs",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVVFkNG1wbUhfX3JKaElSZGUtemZQX0cxandhbTU3TjBUUVljNHZHLXJrN3psbzVVbHFmMzNJUE1JcHdldDVWMHFiT2k2andUUWVvc1RFRkxZUHROUlRHQ0JwUlZjdWsxcW85LUVQT0J3bFJfVzlFVDFjM29pNWJ0NnhXSzdaaWx4MTR0NXpBQ2FLblFzYnJiRk5iSm43cm53dXFvdld1a1EzaU5CeTRLOHRDeURiTVQ0UUFaR0ppTkdsd190YnVkUVluOVo2b3JLdW9MUTNpTndoTjV2QmNMNQ?oc=5",
-   "date": "2026-12-17T11:28:24+00:00",
-   "p": "glo",
-   "source": "MEA (via site search)"
+   "title": "| CBHI - Ministry of Health & Family Welfare",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1ma3ZOQUx5aUpYRHBfYmliREY5VTlKbk1maTYzZzFzTFBaXzRTUmUtUUtIQXpwWnR3M0doUG1FOXpfdEk?oc=5",
+   "date": "2026-12-17T10:44:38+00:00",
+   "p": "qol",
+   "source": "Health Ministry (via site search)"
   },
   {
-   "title": "Prime Minister calls on His Majesty King Philippe of Belgium - Ministry of External Affairs",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcjhhMjRWZFpyRjFmNlJYdlRCWW5IYUhQeDNrZTc3QklGVjBTQ3dtUEFmS042dmVmMldTMXh3bVJGWHQ1X3d2TGpSaUQ3WUs5aS1oZ05pMWQ5SlFlaWFBOC1MQ2k3VkZfcHVtNFh2MmJaQzNFSWlmZkNBZWZiNW5VYWJCYmx2VjFxaHQwTFlUbUhoNDI5N1IxdHRyTlBMc2NGaVV0SGo2ak9yR0ct?oc=5",
-   "date": "2026-12-17T09:43:29+00:00",
-   "p": "glo",
-   "source": "MEA (via site search)"
+   "title": "List of shortlisted candidates for the assessment/interview to the post of Senior Resident through written examination held on 1 - Safdarjung Hospital",
+   "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNLVVVc0s1RExBUmI2Rml0NDhpWTN1ZW5lbkxLMmlOVVdvd3Q1WUk0VjU3RTlzR3BLT24tdHlVc2p4VkRNZ194VzdVS3UzcG5TYVJQMFN4Y1dYU3lKZUNKUTVkN1VZSWpVVndFUlh4azNUdWdlRjBqakt2WmVUVnFORzEwajM5cGctMUgyTTIwQmdkNy1XbGR4ZnQtc29zTVVuOUtWYVFKUHJfYzA2eC01azV6U1BYZ0p0RndlT0JnYzczTUtMa1Z1RDB5VlhSRmVmRnpwbXZRaXBFa0Juc29uVmVUdGR6SG94RUJhMHF6MlRvVHMxaUFCS0xVNm40MTk3WkViNEpnaXZZR2MxTVJrMWFhVkdFVTNOamxwXzZZbzN5Yy1XdDkxTkM0R0YwYnJ3R0sySnhKb29VR2dKYWJ3a05teDRFZ2pScjR3TG1Fa0V0NlZDUmJfM1VmdFBuZVlCQUdvR21LT2lSdncwXzBkbGZNSnFJV0VfZUwxbTAwdVhYTXpEc19PZzgybWZGX2VBZFFNUHo3QQ?oc=5",
+   "date": "2026-12-17T08:00:00+00:00",
+   "p": "qol",
+   "source": "Health Ministry (via site search)"
+  },
+  {
+   "title": "National Malaria Elimination Programme - IHIP-Integrated Health Information Platform",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1FVy1pd041Nk4weXNFaDJJWXJpekxNeVJYTXVzaEpKUXd5X1RjUkJNdVh1LUU2c1pnRy0ydVowbXhXamlw?oc=5",
+   "date": "2026-12-16T08:00:00+00:00",
+   "p": "qol",
+   "source": "Health Ministry (via site search)"
   },
   {
    "title": "Highlights - MoSPI",
@@ -339,7 +367,7 @@
   },
   {
    "title": "lSSal ,,.H\"W* - FSSAI",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkMyNlJwc0dpdGNyNzRVMm9hQTBIRUh5VUpwemEwTGRWQThiRlNNRDFoZEp3THpITVBXTkNfSVZIV2FBOERnaVZQOElWdlVhbmIxNEtuTzZ0Vnl2S21TRENmRGdQR3dMQ2x6SExWTW4zcGt6LXNieV94b3RCWk1IbXdBSXZ2Rnc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BMlhGalYyRHJNbGlvZEVrczNCQU5MVHF3eGZrd01QTTZ4cldKZFpvanhyWFdYMkg4cHNiZ2VfRlI1bFBsZDY0Rlg2Yk10bkNtbENjNFVxMXVWUzVPNWdnY1p0UGJ3cldMMGlnajk3RUtxNEE?oc=5",
    "date": "2026-12-10T08:00:00+00:00",
    "p": "ind",
    "source": "FSSAI (via site search)"
@@ -394,6 +422,13 @@
    "source": "FSSAI (via site search)"
   },
   {
+   "title": "1. Release Overview 2. Feature/Enhancements in the Web Portal 3. Feature/Enhancements in the PWA - NCD Programme",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CdU9MX09EU0ZZY05Fd1g1STRZNnNlYWsyWHJvUzB1VFhIWG51YUZXV1JESzhQUDBUYzdrWG1GWThGZ3hsM0d2YVpNbWlTV2dwYmVxRklKMTJIVmUzdURwVklyaE1sRlNrRW9iRVBybWlwS0FMMV9z?oc=5",
+   "date": "2026-12-01T08:00:00+00:00",
+   "p": "qol",
+   "source": "Health Ministry (via site search)"
+  },
+  {
    "title": "Ministry of Statistics and Program Implementation | Government Of India - MoSPI API",
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Xd1RXc2FlVmhMNi1ERTIxTmdhYl9adlp5ZG9EdElWWmdGbEIyR0w4VnVCSlVhWXg1aW5MUWdiSkRvQQ?oc=5",
    "date": "2026-11-30T09:09:59+00:00",
@@ -415,13 +450,6 @@
    "source": "MoSPI (via site search)"
   },
   {
-   "title": "ADVERTISEMENT - Safdarjung Hospital",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNSDJTVWtnanJ3NjhwQUw4cjZTcjJhZEFBZ3N3RzEwVkVDOThib0lHSXRhNk9qYk1yQ05ySDdVVTlTNWxySG1NeGJUb3F0S1pVeVZlel91WTFsZk9RUnZuS2JkSnFjQ1UzeVlmM3VzYTl3TDUtczBNTnN6dWtMMnhnaHdEak55RlI4WmNoQTZmUzh6a2tvM2dMV1FoeVNzNXI0Zm9tQVl5U3Iza29sZmFqMFQtb0pUcmk5ekxielhWajBFYjM1dFhtd2g2ZkdvaTNqMEd4M1JfV0Z4V2lpdHU2aEFlSmNlUHVJSnMzdnFKcXJ3alF5UWtPa0RpV05yQk1uN3Q4SG5fSVRVQWkxYURPS2lSMklDNy1UaHNBWWJabEVXY192Tl9nSE93?oc=5",
-   "date": "2026-11-30T08:00:00+00:00",
-   "p": "qol",
-   "source": "Health Ministry (via site search)"
-  },
-  {
    "title": "The Delimitation (Second) Bill, 2026 - PRSIndia",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XZHcyZjZjaktHX0UwTkczZkdGQ19jZ2IyeGNhWG90SWRuLVNIMUxzQnpaVFd5bmpYcEIwZjlKUUVUWThWdk5ZMXlqWEVMZmxSWnhTbDVFRWJaV0FNSlA2cVdXZ0ZrN19JX0c1TEZHZ1p5Zw?oc=5",
    "date": "2026-11-30T07:21:13+00:00",
@@ -436,7 +464,7 @@
    "source": "MoSPI (via site search)"
   },
   {
-   "title": "FoSCoS - FSSAI - FoSCoS - FSSAI",
+   "title": "FoSCoS - FoSCoS - FSSAI",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rU3hPV01mUkIxa09GRjZldHA4NjNadFVPVE1vQzgwWFkzRFBJLXpTYWRDTDE3b28zUzJUUGp6eDhSM1lGTm5wOE5ORkZEUUZyaHR0MzNPSkV6Z1ZrUFhYVVJDTHpRamFYWGFwWFZ1X2xqLXpDTDFBNA?oc=5",
    "date": "2026-11-29T21:28:21+00:00",
    "p": "ind",
@@ -471,25 +499,11 @@
    "source": "MoSPI (via site search)"
   },
   {
-   "title": "OCTOBER 2026 - PAIMANA",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNamJzNDBZd3FSMm1lX19CMTJfOGRsNnNEaWlES244bEdzMzBveVhOalZ2TUNMSkdkaldZRkZGTERHLTZkNm5WWmRHTW04dm15TG9zWmRlOVBncXZ1cEFRMjBQNERVSHhRbm1GSm9jcExOLWxocXA2aUJ3MGdJdHlHZUdhdlZjbWhQN25pUXVJY2FBdEk?oc=5",
-   "date": "2026-11-27T13:00:54+00:00",
-   "p": "eco",
-   "source": "MoSPI (via site search)"
-  },
-  {
    "title": "Direct Recruitment to the Post of Scientist ‘B’ - Ministry of Electronics and Information Technology",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPekxkTGFQZnkzWjktVERkcW9sdGFvaHFjVThjTW1KVldTeFRTYnhjTFFoYmtobi1OZW53MjY1dTlfa2xPM0c0LXI1Q2ZRSTQ2VDVrcXNoamJfSGJjRnZ6amFfUkhQQ3hUdzRaV1JudDN3SGcxOTM3QTB1emVySHc0NUY2WHhpRXNoUlVhdWt6akpOMS1XQTR5STNvNkFLbWo1XzVQbzlsUVJreldfeURZ?oc=5",
    "date": "2026-11-27T08:00:00+00:00",
    "p": "tech",
    "source": "MeitY (via site search)"
-  },
-  {
-   "title": "Publication Chapter | MOSPI - Ministry of Statistics and Program Implementation",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WdnZLZFhGaDQ1Qjk0QU9IRXExVmI2RjNtaVRvLU80WmpTU0RCcVZWZXU1ZWRHZm1oZjBIZkZrNm4tRHRRTjE4Y05JbmJSTlBnUjUtRFNFX3VRb2hjZjFUbUJwb2VJMTg?oc=5",
-   "date": "2026-11-26T17:17:00+00:00",
-   "p": "eco",
-   "source": "MoSPI (via site search)"
   },
   {
    "title": "Government of India Ministry of Electronics and Information Technology Electronics Niketan, 6 CGO Complex New Delhi – 110003 - Ministry of Electronics and Information Technology",
@@ -527,6 +541,13 @@
    "source": "FSSAI (via site search)"
   },
   {
+   "title": "National Metadata Structure - MoSPI",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM18yUldaOU55bVl4NkdVUWhqYTdVUm5VaHFyekFtcWZ2LU1ZeVNMUDlWMmpOSlFJMnJRckhwcE91aUttNE5jbXlqckw4MjJxazQ5bTg4eEVsNjkxTzJDcWd3Q3Q0WHE1RlZ6X19QNHlMaUxnVlNucG5jZ2M5WjFkOGVLM0o3WnZGdHJvSkdiV0lfTzlEd05Ib2huMkV2V0Q1cVNuR0REQ21sNVk?oc=5",
+   "date": "2026-11-10T23:37:47+00:00",
+   "p": "eco",
+   "source": "MoSPI (via site search)"
+  },
+  {
    "title": "ADAMYA : Call for Problem Statements - Ministry of Electronics and Information Technology",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GLXgwWWdFU0s5aXdMZXFLRnJMRE1RZTJsc2owX0luZHRKMlRQUW15dWl4b0dVVUh2LTJzbFBXUG8yMkRza3Frd09EczQ1VmhrSTVITkl1LVQyZ19MZ3JJVGR5cw?oc=5",
    "date": "2026-11-03T18:06:22+00:00",
@@ -548,9 +569,44 @@
    "source": "MeitY (via site search)"
   },
   {
-   "title": "Media & IEC Gallery - Tobacco Free Youth Campaign 4.0 - National Tobacco Control Programme",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1za2Q4dmVONmJDQ3A0U193MDRPM2VwQnJncllVYUY4YU02THZkczJXbkNmVWVNMTB6NjFKUXBkZ05la3pkM1Y2S3ZIbmM4bEt3b3BmMklTbw?oc=5",
-   "date": "2026-10-28T10:30:30+00:00",
+   "title": "National Tobacco Control Programme - National Tobacco Control Programme (NTCP)",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GQnM5aG02OWp5LWJsNGxWQXpKYUpwNjFpelJqTzZ1SWNSQjdCY0VQR19ldnlFck5SRWZKXzVjWG92ZktFRmNlVEtRTDBFZmFYV0tJZDU3MlkzU2JsakdCbHdNcjQ?oc=5",
+   "date": "2026-10-28T07:00:00+00:00",
+   "p": "qol",
+   "source": "Health Ministry (via site search)"
+  },
+  {
+   "title": "National Tobacco Control Programme-Health Worker Guide - National Tobacco Control Programme",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TdUpTd2F5WFNVcDc2ZzBmbEZ4Nm5MOHFRTkNwSzJ6azNNc2Q2MGhVcnI5ZHdmemFfNWhTVFpKSUtKNk9nWlNyS1ppSW9ZUjFGdmF6TVRyUQ?oc=5",
+   "date": "2026-10-28T07:00:00+00:00",
+   "p": "qol",
+   "source": "Health Ministry (via site search)"
+  },
+  {
+   "title": "OVERVIEW AT NATIONAL LEVEL - National Tobacco Control Programme",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nWnRZLXVZOWJLRC1PaGhROXBJeVpYVDg0QnJkemY3bE0xeGFDSVBqU1JZTldmYzNJYVJFaWd4WlRJX2xWQ0ltOXhfdw?oc=5",
+   "date": "2026-10-28T07:00:00+00:00",
+   "p": "qol",
+   "source": "Health Ministry (via site search)"
+  },
+  {
+   "title": "National Tobacco Control Programme - National Tobacco Control Programme",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0yWEZvbWxtLV9vVEwtOHhycUtjVjhFRHd5UURJejhRM2hBaGpJa1FlaGp0M0o4eDBRc3luQ1BoRFJ0NEM2?oc=5",
+   "date": "2026-10-28T07:00:00+00:00",
+   "p": "qol",
+   "source": "Health Ministry (via site search)"
+  },
+  {
+   "title": "National Tobacco Control Cell (NTCC) - National Tobacco Control Programme",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1RVGFzb1lvS1FQaUdBOU5QbTlsZVZ0WUJRcDhqSXp3MUhxLVRIQXNVLS04UHRyRkJhdEVzcm1ZRVBUajd6?oc=5",
+   "date": "2026-10-28T07:00:00+00:00",
+   "p": "qol",
+   "source": "Health Ministry (via site search)"
+  },
+  {
+   "title": "National Tobacco Control Programme - National Tobacco Control Programme",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54b0ZFV0dEa2FLUGplR1NiNFE3YmFsSzNSU0tsbm41T29ERnU0eHpJc1NpZmxXZHcwOHo2N2FPUkdhX1N1M0VhOTdR?oc=5",
+   "date": "2026-10-28T07:00:00+00:00",
    "p": "qol",
    "source": "Health Ministry (via site search)"
   },
@@ -567,20 +623,6 @@
    "date": "2026-10-25T07:00:00+00:00",
    "p": "eco",
    "source": "MoSPI (via site search)"
-  },
-  {
-   "title": "RMLH - Ministry of Health & Family Welfare",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8zd0VoSVNYUHBWWW9JM3p6NkN1VURSYTRXRElsWndIVURrMEJJY3d5RnAyZkJ2Q1pEZGRBbFRQTjR4TWJk?oc=5",
-   "date": "2026-10-20T15:45:11+00:00",
-   "p": "qol",
-   "source": "Health Ministry (via site search)"
-  },
-  {
-   "title": "MOTHER-CHILD PROTECTION CARD 2018 - nccmis",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRDV0MVlINjZ2cGI0M2FmdjFIRGlzWHV4dUg1YVMtRERjMDRkTHBDZHMxNmFLbzFteTVkeDVROHpiSFcwYTljdC01TWx6NG1jaW1DSUQwRXFfX1BlbFNpaDF3LXk4eEdmQXVNNUtoZHNxUldLbXpBbndSVnNQaURXdGJ1RQ?oc=5",
-   "date": "2026-10-19T07:00:00+00:00",
-   "p": "qol",
-   "source": "Health Ministry (via site search)"
   },
   {
    "title": "MPMS - Ministry of Electronics and Information Technology",
@@ -611,16 +653,16 @@
    "source": "MeitY (via site search)"
   },
   {
-   "title": "- IHIP-Integrated Health Information Platform",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yY2JCb0lFS1JjWW9PR05wb3h1U3lEY0FpNFJ3M2NOTDVNWFpJZzNDdTFURkFfZUNwNjBiUU5rd1BqNzZFb21QcEJGZGZEM2NXM1E?oc=5",
-   "date": "2026-10-16T11:29:20+00:00",
-   "p": "qol",
-   "source": "Health Ministry (via site search)"
-  },
-  {
    "title": "GENESIS Pravaah Paathshala - Innovators Edition | Gandhinagar Edition - Ministry of Electronics and Information Technology",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zQ0Y0QV9GM2pkaXlmdFZ6cUVMbGZacWhhZ0IzQWU3bUhqVEROV3R1b3dxalFaY184c2lNV1JqbVVMNm82bmRJNzEzZ3JJVkJ6T1Y5YVo2U21MUVN2bGxnbg?oc=5",
    "date": "2026-10-13T14:45:16+00:00",
+   "p": "tech",
+   "source": "MeitY (via site search)"
+  },
+  {
+   "title": "MeityStartupHub - MeitY Startup Hub (MSH)",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAxdjVTMGptdlJyeHhwZGNEUEJLbEQzM041NDRhMDNzMlM5NlN3bl9ZSjVlS1RxMjkySUdIcVpHV1Z2ZkJaS1VOQw?oc=5",
+   "date": "2026-10-03T12:22:34+00:00",
    "p": "tech",
    "source": "MeitY (via site search)"
   },
@@ -639,25 +681,11 @@
    "source": "MoSPI (via site search)"
   },
   {
-   "title": "Blood Bank Login : Portal/Application - Ministry of Health & Family Welfare",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rbmZjcUpFMWRTN2lEV0FVaWtEdFI4YjIzcmFEVjROSVVLSlJ3RUh4LXhoWEFVV3BnTU1SQzJROVc4Y3haN29HV0ZBX292Q0FzZ1c3cFEzcXR4bS1rZ095cUpROA?oc=5",
-   "date": "2026-08-27T13:15:50+00:00",
-   "p": "qol",
-   "source": "Health Ministry (via site search)"
-  },
-  {
-   "title": "Central Government Health Scheme - CGHS",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04b3QyVm1fVHdnN2ZLNG10T2pCQ0RkSGdLLXFic1NRSEV1WnJhSXowcjlkRnlfakViN2Z6LVRYcHNOc2RsekZkdWFVRElvVXdTNjVUaHNSYVhJVUtqZnk3cm9WSWRyR3pQUThIUVpfQVlXaXJYU0hVakFB?oc=5",
-   "date": "2026-08-11T05:03:08+00:00",
-   "p": "qol",
-   "source": "Health Ministry (via site search)"
-  },
-  {
-   "title": "AMB | Anemia Mukt Bharat Abhiyaan - Ministry of Health & Family Welfare",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95bVFibGpPN3JBU2JlQV9UVWROSHdoMTZncFpvNHAxSTg0MHI2VmpFVV9kb0QxY21rcXZNbU9ZQUpteV9YTDlpZQ?oc=5",
-   "date": "2026-08-04T07:41:51+00:00",
-   "p": "qol",
-   "source": "Health Ministry (via site search)"
+   "title": "Highlights - MoSPI",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVFZVcHdCajdKYVJBV2x6NWpta3Fvc0t3QlNkdy1WMWQ4clZhSUwwZ21JVW5FUkFXVi1IQ3owYlM5M21rdEVYbUNlS0xNWVNjSFo4TUZHelppRzR0bmFTbWVJbVJpV1FuSnFscElXNFY0eVNpTTdMYXk0czlMVEtfS0JfQlZxNmx5Sm9LLVZTb0F3Rjhla01DWEc4QTgzRlNTMVVUWmpBdHlBZ3FKME5NMVNHOVp6UmFQQXZKb2cxWElsM0gxaWxDRURiRFd1eDdWaUZkMm5Sd05NaGlXWHVsUnRWbjZhYVRmVmc?oc=5",
+   "date": "2026-09-14T16:52:59+00:00",
+   "p": "eco",
+   "source": "MoSPI (via site search)"
   },
   {
    "title": "Monthly Report for the month of August 2026 CDSCO, Port Office, Visakhapatnam: - CDSCO",
@@ -667,39 +695,11 @@
    "source": "CDSCO (via site search)"
   },
   {
-   "title": "Subiect: Draft Seniority List of SAG Level Offcars of Centrat - RMLH",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY0ZhSGRhbU9UcnBRXzluNFFTVVFRWXItWDJKREJlU1J2T1pNOVZjRHFLb2tac2k3VHg4LUM1Y1Z1LU5fLW9sWk5qVFR6VUhGVG9DYTlKRW1XLUM2OWNiZkRQR2xMaGpvb2NkRVgtTk5PeFNyM1pFdFBoUEtybTc1ZmFFbUExR1NrSHZybkktSmJXVEpFaERlZVpETUEzZlhOV1VV?oc=5",
-   "date": "2026-07-31T08:36:06+00:00",
-   "p": "qol",
-   "source": "Health Ministry (via site search)"
-  },
-  {
-   "title": "Welcome to CGHS Beneficiary Login - CGHS",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wYkFJcFBIT2JISXdGdjFpR3V3NlRub3prUWpRaU43bmx1NTdXdlVjRFM0eU8wNzU2Sm5YNml4dTBkeENUZ2VManY1ZExCNmdFUTQwaTA5RlJUTVpnN1lxYXhpc1VPdw?oc=5",
-   "date": "2026-07-27T16:32:10+00:00",
-   "p": "qol",
-   "source": "Health Ministry (via site search)"
-  },
-  {
    "title": "The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026 - PRSIndia",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY08wbjhZbTN2N2hYeUYyS3BwSDhaSng2blBYRlJBT3JDQVNXSFNSQVRpNE1jbFFNc2tUXzU4bHotMVVGR3lybU1UTFNBSG51VmpVdEdSLW9USllpVk9GM3hpRE1pM0YwNzlMOHJEcG93d3pFRm9QdXBnSkR1YjhOemppQ3ZkS0ZIMzFxWkdGS0xnUXhyZGtqaWEzZ2t2VnhQOWR3?oc=5",
    "date": "2026-07-27T07:55:09+00:00",
    "p": "con",
    "source": "PRS India (via site search)"
-  },
-  {
-   "title": "NACO - NACO",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JUjNwdXZmOXBwN2RGWHJfZU1sV0c3c1RNQXl3azBtaWxmZVd5TzVlWVJlTFlkWHl2RlN3ODIwdURheDQ2aGctQUtYaw?oc=5",
-   "date": "2026-06-23T13:43:40+00:00",
-   "p": "qol",
-   "source": "Health Ministry (via site search)"
-  },
-  {
-   "title": "NACO - NACO",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90Yi1WeTF1dHFGTFo4OFFjNEt0M29qc2E0a2g4RG1wLTBtQUZSbk96NGxGZktVdkZHUU1OVGp4WWZ1c1hSa2Z6WnVjU3hjZjkweWFuX2hNS0VXUQ?oc=5",
-   "date": "2026-06-17T18:04:01+00:00",
-   "p": "qol",
-   "source": "Health Ministry (via site search)"
   },
   {
    "title": "FSSAI directs stakeholders to discontinue the use of newspaper for packaging or serving food products - FSSAI",
@@ -821,6 +821,13 @@
    "source": "CDSCO (via site search)"
   },
   {
+   "title": "- CDSCO",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYzBVNGY4QlkzTWhHM0pDN3Y1VEN0MDRzRDVqQlNYUFdwb19KUlpqcXN4MV9BVGNJTC1nMnc3aTZfdWZwbG5kRFl0YlFVTU1XMTV6SkVNQTF1Vmd0eHJfZEtOUHJTQTBpS0gtYWx0V2tXVDNCRWJjVzlIeF9MOXh5bEU0LU9CS2dZZUJNLXRtNGZ2OHdNWU5NNVhTVEJWYmJ3bWREdi0xdXhjcEhRekJkYmJwUQ?oc=5",
+   "date": "2024-10-01T22:29:33+00:00",
+   "p": "ind",
+   "source": "CDSCO (via site search)"
+  },
+  {
    "title": "Recruitment & Rules - CDSCO - CDSCO",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zUGxxaEpFbEpIbnppVW9lOUxtdXdHNjdTUGllUXltRWFiVGV2YjZWN2xBT0w4eFZZS0pQZ1pBZk03VFV5ZDE3QXktSU1ZNjRtWm5kMjlGeGlJQTZUbk9RZ2t6aEhXZzN3TnVj?oc=5",
    "date": "2024-07-11T05:08:27+00:00",
@@ -850,6 +857,13 @@
   },
   {
    "title": "Untitled - CDSCO",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTkhidzlQd01RZWZlcnppTU5PeU5Pbk5qVmNlWldUMmZ0TWZ4SFJLdDM1VExnMDg0VFRWX3AxaTVORnctUWJINnpsTDVpa0hEQ2hLQjhMQ0FUODJDQlFlVFpoaXdvQjUwejNyd25fT0FBRVB6NjY1MVI2WWhnUmswN3BEOXQ3d2VaM1VPOWk0YUo?oc=5",
+   "date": "2023-10-01T14:46:58+00:00",
+   "p": "ind",
+   "source": "CDSCO (via site search)"
+  },
+  {
+   "title": "Untitled - CDSCO",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdlVxYVZmQ1M3eHl5dkVmRzFad2kyZnd4LVFqS2d6WTVmaElwbEY0a3VRRkZqUkdia2hsaGxVWkxNemRBSjBOYTNjdHA1Sl9KR1lTdkQ3NktrR1JXM1h6QWN0RUZJZVE0UU03elVXYTNuS3ZVU3FOVURUaGdrVFVJZXkwQmN6cXJ6Z0J5M00xRjlFTHBR?oc=5",
    "date": "2023-07-31T07:00:00+00:00",
    "p": "ind",
@@ -863,18 +877,18 @@
    "source": "CDSCO (via site search)"
   },
   {
-   "title": "Medical Device Rules, 2017 - CDSCO - CDSCO",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaFdSZV9COUpsWVpna1NGZWlpcm5Xb256ejhYZWxCSV9PSzVjczNmLXZENGVmbzBXOURvbnUzaU90aVczTnpsOTFsUGFjNGhmRzZkUlZkUGwtRWtUUDU1ckRNRGR4WHJraENNWkRuNlNvdlhWSkd3cHJKN1dLZ0txeWdtZzc0OFUtZGZKd01lX1A3czREdVlmeFVOdDduZFR6c2l2S1U2cHRReDdPRmpIUjk0Zw?oc=5",
-   "date": "2023-02-19T14:18:57+00:00",
-   "p": "ind",
-   "source": "CDSCO (via site search)"
+   "title": "Completion of Recovery Certificate No. RC9331 of 2026 in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
+   "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-rc9331-of-2026-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106484.html",
+   "date": "",
+   "p": "inv",
+   "source": "SEBI"
   },
   {
-   "title": "Drugs and Cosmetics Act, 1940 - CDSCO - CDSCO",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaGY3WUJIY1U0NHFJdDBaV2k1RjFpelpDVTBYdU9wOVVhSEJoTktabEIzX2FVMXkzMkxiYVpwQmtvOEFuNlJ6S2NzOTNKV1h5NmJkS0VoNUMwZEJWUmJnb2lyRkR1WngxampOblZQMG9GUEh0eFBQa3lTS1ZkM2l0Y1R2YllpLXI4UHkzanQ4NXNYeHpUbkN0NUtyVVdaMzN3bVNrcVlHc3NDdFQ3dzFLbVQ2VQ?oc=5",
-   "date": "2022-12-01T16:00:35+00:00",
-   "p": "ind",
-   "source": "CDSCO (via site search)"
+   "title": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15939 & 15940 of 2026 dated December 23, 2026 against Saket Jalan  (PAN: ABSPJ5836A) [Defaulter] In the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan. under Recovery Certificate No. 9329 of 2026",
+   "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15939-and-15940-of-2026-dated-december-23-2026-against-saket-jalan-pan-abspj5836a-defaulter-in-the-matter-of-orange-rich-finan-_106486.html",
+   "date": "",
+   "p": "inv",
+   "source": "SEBI"
   },
   {
    "title": "Exemption Order in the matter of Naga Dhunseri Group Limited",
@@ -963,20 +977,6 @@
   {
    "title": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15937 & 15938 of 2026 dated December 21, 2026 against Tirumala Lakshmi Venkata Ramesh  (PAN: ADMPT9962D) [Defaulter] In the matter of Shares Bazaar Pvt Ltd.- Research Analyst. under Recovery Certificate No. 9330 of 2026",
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15937-and-15938-of-2026-dated-december-21-2026-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-defaulter-in-the-matter-_106453.html",
-   "date": "",
-   "p": "inv",
-   "source": "SEBI"
-  },
-  {
-   "title": "Appeal No. 7205 of 2026 filed by Nitin Goel",
-   "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7205-of-2026-filed-by-nitin-goel_106401.html",
-   "date": "",
-   "p": "inv",
-   "source": "SEBI"
-  },
-  {
-   "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
-   "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
    "date": "",
    "p": "inv",
    "source": "SEBI"
